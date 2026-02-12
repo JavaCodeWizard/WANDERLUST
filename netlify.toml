@@ -2,10 +2,9 @@
   command = "npm install"
   functions = "functions"
 
-[functions]
+# This fixes the "must be an object" error from your screenshot
+[functions.app]
   node_bundler = "esbuild"
-  # This is the critical line:
-  "app" = "app.js" 
   included_files = ["views/**", "public/**", "models/**", "routes/**", "utils/**"]
 
 [[redirects]]
