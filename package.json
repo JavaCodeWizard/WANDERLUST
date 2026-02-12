@@ -1,6 +1,6 @@
 {
   "engines": {
-    "node":"v22.18.0"
+    "node": "v22.18.0"
   },
   "name": "majorproject",
   "version": "1.0.0",
@@ -31,6 +31,7 @@
     "multer-storage-cloudinary": "^4.0.0",
     "passport": "^0.7.0",
     "passport-local": "^1.0.0",
-    "passport-local-mongoose": "^8.0.0"
+    "passport-local-mongoose": "^8.0.0",
+    "serverless-http": "^4.0.0"
   }
 }

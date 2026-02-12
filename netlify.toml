@@ -1,0 +1,13 @@
+[build]
+  command = "npm install"
+  functions = "functions" # Netlify will still use this as a temporary build path
+
+[functions]
+  # This tells Netlify that your root app.js is the function
+  node_bundler = "esbuild"
+  included_files = ["views/**", "public/**", "models/**", "routes/**", "utils/**"]
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/app"
+  status = 200
