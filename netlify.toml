@@ -1,10 +1,11 @@
 [build]
   command = "npm install"
-  functions = "functions" # Netlify will still use this as a temporary build path
+  functions = "functions"
 
 [functions]
-  # This tells Netlify that your root app.js is the function
   node_bundler = "esbuild"
+  # This is the critical line:
+  "app" = "app.js" 
   included_files = ["views/**", "public/**", "models/**", "routes/**", "utils/**"]
 
 [[redirects]]
